@@ -9,8 +9,8 @@ export async function generateMetadata({
   const { facultyId } = params;
 
   return {
-    title: `Faculty ${facultyId}`,
-    description: `Meet ${facultyId}, expert language mentor at Let's Speak.`,
+    title: `${facultyId} | Faculty`,
+    description: `Meet ${facultyId}, a language mentor at Let's Speak with Surendra, and discover how expert guidance can support your learning journey.`,
   };
 }
 

@@ -10,6 +10,6 @@ export default function robots(): MetadataRoute.Robots {
         disallow: "/api/",
       },
     ],
-    sitemap: "https://www.letsspeakglobal.com/sitemap.xml",
+    sitemap: "https://speakwithsurendra.com/sitemap.xml",
   };
 }

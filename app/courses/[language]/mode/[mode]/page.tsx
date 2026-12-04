@@ -38,8 +38,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const description = modeDescriptions[modeKey] ?? `Explore ${langLabel} ${modeLabel} learning options.`;
 
   return {
-    title: `${langLabel} ${modeLabel} | Let's Speak Global`,
-    description: `${description} Choose between structured Levels or community-driven Clubs.`,
+    title: `${langLabel} ${modeLabel}`,
+    description: `${description} Choose structured learning levels or community-driven clubs with Let's Speak with Surendra.`,
     alternates: {
       canonical: `/courses/${langKey}/mode/${modeKey}`,
     },

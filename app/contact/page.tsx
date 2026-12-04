@@ -4,9 +4,9 @@ import styles from "./styles.module.css";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Contact Us | Let's Speak Global",
+  title: "Contact Us",
   description:
-    "Have questions about enrollment, courses, or faculty? Get in touch with the Let's Speak Global team — we're happy to help you start your language journey.",
+    "Have questions about English or Hindi courses, enrollment, or faculty? Contact Let's Speak with Surendra and get help choosing the right learning mode and stage.",
 };
 
 export default function ContactPage() {

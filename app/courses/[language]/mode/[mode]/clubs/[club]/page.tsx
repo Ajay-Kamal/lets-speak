@@ -20,7 +20,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 
   return {
     title: `${displayLang} ${displayClub} | ${displayMode} Learning`,
-    description: `Join the ${displayLang} ${displayClub} at Let's Speak Global. Experience ${displayMode} learning with expert faculty.`,
+    description: `Join the ${displayLang} ${displayClub} club for ${displayMode} learning with expert mentors at Let's Speak with Surendra.`,
     alternates: {
       canonical: `/courses/${language}/mode/${mode}/clubs/${club}`,
     },

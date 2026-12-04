@@ -82,11 +82,11 @@ export default function Navbar() {
 
           {/* Desktop WhatsApp Button */}
           <a
-            href="https://wa.me/919959751194"
+            href="https://app.speakwithsurendra.com"
             target="_blank"
             className={`${styles.whatsappBtn} ${styles.desktopWhatsapp}`}
           >
-            Book 3 Free Demo Classes
+            Sign Up for Free Demo Classes
           </a>
         </div>
       </header>

@@ -11,9 +11,9 @@ import ClassroomCulture from "@/components/ClassroomCulture/ClassroomCulture";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Let's Speak Global | English & Hindi Language Courses",
+  title: "Let's Speak with Surendra | Shaping Futures Through Language Skills",
   description:
-    "Join structured English & Hindi language courses with expert mentors. Choose from Offline, Online, and One-to-One modes across 7 progressive learning stages.",
+    "Join structured English and Hindi courses with expert mentors. Choose Offline, Online, or One-to-One learning across 7 progressive stages.",
 };
 
 export default function Home() {

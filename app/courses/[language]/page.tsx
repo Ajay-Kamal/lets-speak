@@ -20,10 +20,10 @@ export async function generateMetadata(props: {
   const langLabel = languageNames[language] ?? language;
 
   return {
-    title: `${langLabel} Course | Let's Speak Global`,
+    title: `${langLabel} Course`,
     description:
       languageDescriptions[language] ??
-      `Learn ${langLabel} from Foundation to Mastery with structured curriculum and expert mentorship at Let's Speak Global.`,
+      `Learn ${langLabel} from Foundation to Mastery with a structured curriculum and expert mentors at Let's Speak with Surendra.`,
   };
 }
 

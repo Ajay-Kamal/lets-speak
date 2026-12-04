@@ -10,7 +10,7 @@ export async function generateMetadata({
 
   return {
     title: `${language} ${level} (${mode})`,
-    description: `${level} level ${language} course in ${mode} mode with structured roadmap.`,
+    description: `Explore the ${level} ${language} course in ${mode} mode, with a structured roadmap and expert guidance from Let's Speak with Surendra.`,
   };
 }
 
