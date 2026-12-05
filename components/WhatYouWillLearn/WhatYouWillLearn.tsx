@@ -52,7 +52,9 @@ const WhatWillYouLearn: React.FC<WhatWillYouLearnProps> = ({
         </svg>
       ),
       features: [
-        language === "hi" ? "Understand different Hindi accents" : "Understand different English accents",
+        language === "hi"
+          ? "Understand different Hindi accents"
+          : "Understand different English accents",
         "Audio-based learning",
         "Real conversation practice",
       ],
@@ -175,23 +177,26 @@ const WhatWillYouLearn: React.FC<WhatWillYouLearnProps> = ({
   ];
 
   const categories = [
-    { 
-      id: "homemakers", 
-      label: "Homemakers", 
+    {
+      id: "homemakers",
+      label: "Homemakers",
       icon: "🏠",
-      description: "Age is not an issue and you can learn English anytime from the comfort of your own home in your free time."
+      description:
+        "Age is not an issue and you can learn English anytime from the comfort of your own home in your free time.",
     },
-    { 
-      id: "students", 
-      label: "Students", 
+    {
+      id: "students",
+      label: "Students",
       icon: "🎓",
-      description: "You can balance your studies and still improve your English by learning after school or college in your free time."
+      description:
+        "You can balance your studies and still improve your English by learning after school or college in your free time.",
     },
-    { 
-      id: "employed", 
-      label: "Employed in India and Overseas", 
+    {
+      id: "employed",
+      label: "Employed in India and Overseas",
       icon: "💼",
-      description: "You can manage both your professional life and English learning journey with us by spending just 20 mins a day online with us."
+      description:
+        "You can manage both your professional life and English learning journey with us by spending just 20 mins a day online with us.",
     },
   ];
 
@@ -200,7 +205,7 @@ const WhatWillYouLearn: React.FC<WhatWillYouLearnProps> = ({
   };
 
   const getActiveCategoryDescription = () => {
-    const category = categories.find(cat => cat.id === activeCategory);
+    const category = categories.find((cat) => cat.id === activeCategory);
     return category?.description || "";
   };
 
@@ -209,7 +214,7 @@ const WhatWillYouLearn: React.FC<WhatWillYouLearnProps> = ({
       <div className={styles.mainContainer}>
         {/* Logo */}
         <div className={styles.logoWrapper}>
-          <img src="/lets-speak-logo.png" alt="logo" />
+          <img src="/-logo.png" alt="logo" />
         </div>
 
         {/* Header */}
@@ -312,9 +317,15 @@ const WhatWillYouLearn: React.FC<WhatWillYouLearnProps> = ({
           </div>
 
           {/* Category Description Box */}
-          <div className={`${styles.descriptionBox} ${activeCategory ? styles.visible : ""}`}>
+          <div
+            className={`${styles.descriptionBox} ${activeCategory ? styles.visible : ""}`}
+          >
             <div className={styles.descriptionContent}>
-              <svg className={styles.quoteIcon} viewBox="0 0 24 24" fill="currentColor">
+              <svg
+                className={styles.quoteIcon}
+                viewBox="0 0 24 24"
+                fill="currentColor"
+              >
                 <path d="M6 17h3l2-4V7H5v6h3zm8 0h3l2-4V7h-6v6h3z" />
               </svg>
               <p className={styles.descriptionText}>

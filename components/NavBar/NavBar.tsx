@@ -86,7 +86,7 @@ export default function Navbar() {
             target="_blank"
             className={`${styles.whatsappBtn} ${styles.desktopWhatsapp}`}
           >
-            Sign Up for Free Demo Classes
+            Sign In
           </a>
         </div>
       </header>

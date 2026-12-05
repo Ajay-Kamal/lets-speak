@@ -2,7 +2,7 @@
 import { MetadataRoute } from "next";
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
-  const baseUrl = "https://letsspeakglobal.com";
+  const baseUrl = "https://speakwithsurendra.com/";
 
   const languages = ["english", "hindi"];
   const modes = ["online", "offline", "one-to-one"]; 

@@ -132,12 +132,12 @@ export const TEAM: TeamMember[] = [
       image: "/ls/UK-LS.png",
       linkedin: "#",
      },
-     {
-      name: "Sripathi",
-      role: "Englsih Trainer",
-      image: "/ls/Sripathi-LS.png",
-      linkedin: "#",
-     },
+    //  {
+    //   name: "Sripathi",
+    //   role: "Englsih Trainer",
+    //   image: "/ls/Sripathi-LS.png",
+    //   linkedin: "#",
+    //  },
      {
       name: "Sridhar",
       role: "Englsih Trainer",
